@@ -1,5 +1,4 @@
 design notes 
-
 gray bg 
 white text
 bg black
