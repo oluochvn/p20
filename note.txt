@@ -3,10 +3,7 @@ design notes
 gray bg 
 white text
 bg black
-
 black and white aesthetic vibe
 diff color only image
 text color remain closely consistent
-
-
 //font in use
