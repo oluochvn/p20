@@ -272,7 +272,7 @@ function App() {
                 <div className="absolute inset-0 rounded-full border border-white/30 scale-110"></div>
 
                 <img
-                  src="/vbg.webp"
+                  src="/vbg.jpeg"
                   alt="Vincent Oluoch, Full-Stack Developer in Kenya"
                   width="288"
                   height="288"
@@ -427,7 +427,7 @@ function App() {
               <div className="group border border-white/10 bg-white/[0.02] rounded overflow-hidden hover:border-white/20 transition">
                 <div className="relative h-40 md:h-44 bg-[#101010] flex items-center justify-center">
                   <img
-                    src="/pesatrack.webp"
+                    src="/pesatrack.png"
                     alt="Pesatrak personal finance application dashboard"
                     width="600"
                     height="400"
